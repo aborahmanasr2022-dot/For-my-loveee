@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Rowena Only ✨</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600&family=Great+Vibes&family=Montserrat:wght@300&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --glitter-pink: #ff85a2;
+            --deep-rose: #ff4d6d;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #fff0f3 0%, #ffccd5 100%);
+            font-family: 'Montserrat', sans-serif;
+            overflow: hidden;
+            direction: ltr;
+        }
+
+        .top-name {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            font-family: 'Great Vibes', cursive;
+            font-size: 40px;
+            color: var(--deep-rose);
+            z-index: 1001;
+            text-shadow: 0 0 10px rgba(255, 77, 109, 0.5);
+        }
+
+        #password-page {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle, #ffb3c1, #ff85a2);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+        }
+
+        .login-box {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 40px;
+            text-align: center;
+            border: 2px solid white;
+        }
+
+        input[type="password"] {
+            padding: 12px;
+            border: 2px solid var(--glitter-pink);
+            border-radius: 30px;
+            outline: none;
+            text-align: center;
+            font-size: 18px;
+            width: 200px;
+            margin-bottom: 20px;
+        }
+
+        .login-btn {
+            padding: 10px 40px;
+            background: var(--deep-rose);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+        }
+
+        .page {
+            display: none;
+            height: 100vh;
+            width: 100%;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .active { display: flex; }
+
+        h1 { font-family: 'Great Vibes', cursive; font-size: 50px; color: var(--deep-rose); margin-bottom: 10px; }
+        
+        .arabic-text { 
+            direction: rtl; 
+            font-family: 'Cairo', sans-serif; 
+            font-size: 18px; 
+            line-height: 1.8; 
+            color: #5d4037; 
+            font-weight: 600;
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.3);
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        .nav-btn {
+            padding: 10px 30px;
+            background: var(--deep-rose);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 18px;
+            margin-top: 20px;
+        }
+
+        .glitter {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 2s infinite;
+        }
+
+        @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+    <div class="top-name">ROWINA ✨</div>
+
+    <div id="password-page">
+        <div class="login-box">
+            <h2 style="color: var(--deep-rose);">Access for ROWINA Only ❤️</h2>
+            <input type="password" id="passInput" placeholder="Password...">
+            <br>
+            <button class="login-btn" onclick="checkPass()">Enter</button>
+        </div>
+    </div>
+
+    <div id="page1" class="page">
+        <h1>Welcome..</h1>
+        <p class="arabic-text" style="font-size: 22px; text-align: center;">أجمل موقع لأجمل حد في حياتي 🤩</p>
+        <button class="nav-btn" onclick="showPage('page2')">Next</button>
+    </div>
+
+    <div id="page2" class="page">
+        <h1>My Message ❤️</h1>
+        <p class="arabic-text">
+            انا بحبك اوييي ي حبيبتي و دايما نكون مع بعض يارب نكون ل بعض ان شاء الله و بحبك ي احلا حد عرفتوا في حياتي كلها والله بموتتتت فيكي و بحبك اقسم بالله اكيد انتي عارفه انا بحبك زاي و قد اي المهم انك تكوني مقدرههه دا كلوو بحبك اوييي ي رنونتي و يارب نفضل دايما مع بعض و مبسوطين بجد مش قادر اوصفففف كميه القبول اللي فيكي يقمر و كميه الحلاوه و الجمال اقسم بالله انتي عيله تحفهههههههه ي ROWINA بحبك اويييييي 💗💗💗💗💗💗
+        </p>
+        <button class="nav-btn" onclick="showPage('page3')">One More Thing</button>
+    </div>
+
+    <div id="page3" class="page">
+        <h1>Forever..</h1>
+        <p class="arabic-text" style="font-size: 20px;">انتي احلا حد اعرفوا في حياتي كلهاااا وربنا يخليكي ليا يقمر 💗💗💗💗</p>
+        <div style="margin-top: 20px;">
+            <button class="nav-btn" onclick="celebrate()">I Forgive You ❤️</button>
+            <button id="no-btn" class="nav-btn" onmouseover="moveNo()" style="background: #ccc; color: #666;">No</button>
+        </div>
+    </div>
+
+    <script>
+        function createGlitter() {
+            const glitter = document.createElement('div');
+            glitter.className = 'glitter';
+            glitter.style.width = glitter.style.height = Math.random() * 4 + 'px';
+            glitter.style.left = Math.random() * 100 + 'vw';
+            glitter.style.top = Math.random() * 100 + 'vh';
+            document.body.appendChild(glitter);
+            setTimeout(() => glitter.remove(), 3000);
+        }
+        setInterval(createGlitter, 150);
+
+        function checkPass() {
+            if (document.getElementById('passInput').value === "Rontii") {
+                document.getElementById('password-page').style.display = "none";
+                showPage('page1');
+            }
+        }
+
+        function showPage(id) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+
+        function moveNo() {
+            const btn = document.getElementById('no-btn');
+            btn.style.position = 'fixed';
+            btn.style.left = Math.random() * (window.innerWidth - 100) + 'px';
+            btn.style.top = Math.random() * (window.innerHeight - 50) + 'px';
+        }
+
+        function celebrate() { alert('I love you ROWINA! ❤️'); }
+    </script>
+</body>
+</html>
